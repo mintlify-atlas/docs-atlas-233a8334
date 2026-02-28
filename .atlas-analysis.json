@@ -1,0 +1,108 @@
+{
+  "projectType": "saas",
+  "projectName": "HyperDX",
+  "projectDescription": "Open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry",
+  "theme": "aspen",
+  "primaryColor": "#3B82F6",
+  "lightColor": "#60A5FA",
+  "darkColor": "#2563EB",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "deployment"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/logs",
+              "features/traces",
+              "features/metrics",
+              "features/session-replay",
+              "features/alerts",
+              "features/dashboards"
+            ]
+          },
+          {
+            "group": "Instrumentation",
+            "pages": [
+              "sdks/overview",
+              "sdks/browser",
+              "sdks/nodejs",
+              "sdks/python",
+              "sdks/opentelemetry"
+            ]
+          },
+          {
+            "group": "Platform",
+            "pages": [
+              "platform/architecture",
+              "platform/data-sources",
+              "platform/connections",
+              "platform/configuration",
+              "platform/security"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "operations/monitoring",
+              "operations/troubleshooting",
+              "operations/performance"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/introduction",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/dashboards",
+              "api/alerts"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Full-text search and property search with intuitive syntax",
+    "Unified correlation of logs, metrics, traces, and session replays",
+    "Schema-agnostic design working on any ClickHouse schema",
+    "Blazing fast searches optimized for ClickHouse",
+    "Native OpenTelemetry support out of the box",
+    "Real-time live tail for logs and traces",
+    "APM monitoring from HTTP requests to database queries",
+    "Multi-tenant team-based access control",
+    "Custom dashboards with high-cardinality event analysis",
+    "Alert configuration with flexible thresholds"
+  ],
+  "publicApiSurface": [
+    "GET /api/v1/dashboards",
+    "POST /api/v1/dashboards",
+    "GET /api/v1/dashboards/:id",
+    "PUT /api/v1/dashboards/:id",
+    "DELETE /api/v1/dashboards/:id",
+    "GET /api/v1/alerts",
+    "POST /api/v1/alerts",
+    "GET /api/v1/alerts/:id",
+    "PUT /api/v1/alerts/:id",
+    "DELETE /api/v1/alerts/:id"
+  ]
+}
